@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "514957046726",
+    "project_id": "bridge-alu",
+    "storage_bucket": "bridge-alu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:514957046726:android:6d6b6ad5dd930724c738c7",
+        "android_client_info": {
+          "package_name": "com.example.bridge_alu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtT5uiDVC4Zy3xaeBiJH-Zsqgn981rBAI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
