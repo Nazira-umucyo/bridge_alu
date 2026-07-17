@@ -1,5 +1,6 @@
 # BridgeALU
 
+#Demo Video: https://youtu.be/F3E57fMa1yk 
 A Flutter mobile application connecting ALU students seeking internship experience with student-led startups within the ALU ecosystem.
 
 Startups post internship opportunities; students discover, search, and apply for them — with real-time updates and application status tracking.
